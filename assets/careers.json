@@ -1,5 +1,5 @@
 {
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "players": {
         "56947": [
             {
@@ -9,8 +9,8 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
+                "last_date": "2026-11-28",
+                "matches": 2,
                 "goals": 1,
                 "assists": 0,
                 "warnings": 0,
@@ -391,9 +391,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
-                "goals": 1,
+                "last_date": "2026-11-28",
+                "matches": 2,
+                "goals": 2,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -953,6 +953,20 @@
         ],
         "69093": [
             {
+                "season": "2026-27",
+                "sport": "futsal",
+                "competition_name": "Etel\u00e4 Futsal 2026-2027",
+                "category_name": "Miesten Futsal-Vitonen",
+                "team_name": "FC Jaliskirahvit",
+                "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
+                "last_date": "2026-11-28",
+                "matches": 1,
+                "goals": 1,
+                "assists": 0,
+                "warnings": 0,
+                "suspensions": 0
+            },
+            {
                 "season": "2026",
                 "sport": "football",
                 "competition_name": "Etel\u00e4 Jalkapallo 2026",
@@ -1087,9 +1101,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
-                "goals": 2,
+                "last_date": "2026-11-28",
+                "matches": 2,
+                "goals": 5,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -1299,8 +1313,8 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
+                "last_date": "2026-11-28",
+                "matches": 2,
                 "goals": 0,
                 "assists": 0,
                 "warnings": 0,
@@ -1469,8 +1483,8 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
+                "last_date": "2026-11-28",
+                "matches": 2,
                 "goals": 3,
                 "assists": 0,
                 "warnings": 0,
@@ -1613,8 +1627,8 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
+                "last_date": "2026-11-28",
+                "matches": 2,
                 "goals": 0,
                 "assists": 0,
                 "warnings": 0,
@@ -1650,6 +1664,20 @@
             }
         ],
         "84276": [
+            {
+                "season": "2026-27",
+                "sport": "futsal",
+                "competition_name": "Etel\u00e4 Futsal 2026-2027",
+                "category_name": "Miesten Futsal-Vitonen",
+                "team_name": "FC Jaliskirahvit",
+                "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
+                "last_date": "2026-11-28",
+                "matches": 1,
+                "goals": 0,
+                "assists": 0,
+                "warnings": 0,
+                "suspensions": 0
+            },
             {
                 "season": "2026",
                 "sport": "football",
@@ -2179,9 +2207,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
-                "goals": 2,
+                "last_date": "2026-11-28",
+                "matches": 2,
+                "goals": 3,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -2715,8 +2743,8 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-15",
-                "matches": 1,
+                "last_date": "2026-11-28",
+                "matches": 2,
                 "goals": 0,
                 "assists": 0,
                 "warnings": 0,
@@ -3254,6 +3282,20 @@
             }
         ],
         "730846": [
+            {
+                "season": "2026-27",
+                "sport": "futsal",
+                "competition_name": "Etel\u00e4 Futsal 2026-2027",
+                "category_name": "Miesten Futsal-Vitonen",
+                "team_name": "FC Jaliskirahvit",
+                "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
+                "last_date": "2026-11-28",
+                "matches": 1,
+                "goals": 0,
+                "assists": 0,
+                "warnings": 0,
+                "suspensions": 0
+            },
             {
                 "season": "2026",
                 "sport": "football",
