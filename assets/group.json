@@ -7,12 +7,12 @@
             "group_id": "14"
         },
         "status": "ok",
-        "timestamp": "2026-12-06T23:49:29+02:00",
+        "timestamp": "2026-12-06T23:59:26+02:00",
         "error": null,
         "error_message": null,
-        "result_time": 1.284,
+        "result_time": 1.175,
         "apilevel": 1,
-        "time_stamp": 1796593770
+        "time_stamp": 1796594367
     },
     "group": {
         "competition_id": "etejp26",
