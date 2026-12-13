@@ -143,6 +143,10 @@
             "photo": "assets/story-photos/voitto/dsf9905.jpg",
             "media_id": "18139079974709268",
             "published_at": "2026-11-28T15:06:41+00:00"
+        },
+        "4363838": {
+            "status": "skipped",
+            "reason": "too old"
         }
     }
 }

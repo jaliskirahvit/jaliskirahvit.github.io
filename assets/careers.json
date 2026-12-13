@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "players": {
         "56947": [
             {
@@ -391,9 +391,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-28",
-                "matches": 2,
-                "goals": 2,
+                "last_date": "2026-12-06",
+                "matches": 3,
+                "goals": 4,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -959,11 +959,11 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-28",
-                "matches": 1,
-                "goals": 1,
+                "last_date": "2026-12-06",
+                "matches": 2,
+                "goals": 3,
                 "assists": 0,
-                "warnings": 0,
+                "warnings": 1,
                 "suspensions": 0
             },
             {
@@ -1627,9 +1627,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-28",
-                "matches": 2,
-                "goals": 0,
+                "last_date": "2026-12-06",
+                "matches": 3,
+                "goals": 1,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -2207,9 +2207,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-28",
-                "matches": 2,
-                "goals": 3,
+                "last_date": "2026-12-06",
+                "matches": 3,
+                "goals": 6,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -2743,9 +2743,9 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-28",
-                "matches": 2,
-                "goals": 0,
+                "last_date": "2026-12-06",
+                "matches": 3,
+                "goals": 2,
                 "assists": 0,
                 "warnings": 0,
                 "suspensions": 0
@@ -2894,6 +2894,20 @@
             }
         ],
         "226917": [
+            {
+                "season": "2026-27",
+                "sport": "futsal",
+                "competition_name": "Etel\u00e4 Futsal 2026-2027",
+                "category_name": "Miesten Futsal-Vitonen",
+                "team_name": "FC Jaliskirahvit",
+                "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
+                "last_date": "2026-12-06",
+                "matches": 1,
+                "goals": 0,
+                "assists": 0,
+                "warnings": 0,
+                "suspensions": 0
+            },
             {
                 "season": "2026",
                 "sport": "football",
@@ -3289,8 +3303,8 @@
                 "category_name": "Miesten Futsal-Vitonen",
                 "team_name": "FC Jaliskirahvit",
                 "crest": "https://cdn.torneopal.net/logo/palloliitto/6950x.png",
-                "last_date": "2026-11-28",
-                "matches": 1,
+                "last_date": "2026-12-06",
+                "matches": 2,
                 "goals": 0,
                 "assists": 0,
                 "warnings": 0,
