@@ -7,12 +7,12 @@
             "group_id": "1"
         },
         "status": "ok",
-        "timestamp": "2026-12-21T18:20:51+02:00",
+        "timestamp": "2026-12-22T01:17:58+02:00",
         "error": null,
         "error_message": null,
-        "result_time": 0.429,
+        "result_time": 0.394,
         "apilevel": 1,
-        "time_stamp": 1797870051
+        "time_stamp": 1797895078
     },
     "group": {
         "competition_id": "etefs2627",
